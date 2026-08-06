@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/reeveops/reeve/security/advisories/new
+    about: |
+      Report security issues privately. Do NOT open a public issue.
+      Acknowledgement within 72 hours; remediation plan within 7 days.
+  - name: reeve documentation
+    url: https://github.com/reeveops/reeve/tree/master/docs
+    about: |
+      Configuration reference, auth providers, drift detection, policy hooks,
+      self-hosting, and getting-started guide.
+  - name: Discussions / questions
+    url: https://github.com/reeveops/reeve/discussions
+    about: |
+      "How do I..." questions and general discussion. Issues are for bugs and
+      feature requests — use Discussions for everything else.

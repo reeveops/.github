@@ -1,0 +1,102 @@
+name: Bug report
+description: Report something that's broken or behaving incorrectly
+title: "[bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug report. Search existing issues
+        first to avoid duplicates.
+
+        **Do not report security vulnerabilities here.** Use [private vulnerability
+        reporting](https://github.com/reeveops/reeve/security/advisories/new) instead.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the unexpected behavior. What did you expect?
+      placeholder: |
+        When I run `/reeve apply` on a PR with two stacks, only the first
+        stack applies. I expected both to apply.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Minimal, self-contained steps. The smaller the faster the fix.
+      placeholder: |
+        1. Configure `.reeve/` with two stacks...
+        2. Open a PR touching both...
+        3. Comment `/reeve apply`
+        4. See...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: project
+    attributes:
+      label: Project
+      description: Which repo is this about?
+      options:
+        - reeve
+        - tap
+        - other
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `reeve version`, the release tag, or commit SHA you're running.
+      placeholder: "v0.3.0 or <branch>-<sha>"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: engine
+    attributes:
+      label: IaC engine
+      description: If this is a reeve issue, which engine are you using? Skip if N/A.
+      options:
+        - Pulumi
+        - Terraform
+        - OpenTofu
+        - N/A
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, CI provider, cloud, auth method — anything relevant.
+      placeholder: |
+        - OS: ubuntu-latest (GitHub Actions)
+        - Cloud: AWS (OIDC)
+        - Backend: S3 bucket
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / output
+      description: Relevant output, PR comments, or error messages. Paste between the backticks. **Redact secrets** — but assume anything pasted here is public.
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and found no duplicate.
+          required: true
+        - label: This is not a security vulnerability (those go through private reporting).
+          required: true

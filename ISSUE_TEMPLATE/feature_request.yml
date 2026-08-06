@@ -1,0 +1,86 @@
+name: Feature request
+description: Suggest a new capability or improvement
+title: "[feat] "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Search existing issues first to avoid
+        duplicates. Non-trivial changes go through [OpenSpec](https://openspec.dev/)
+        — expect a design discussion before code lands.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: The use case, not the solution. What's painful or impossible today?
+      placeholder: |
+        I want to gate applies on an external policy check. reeve runs preview but
+        there's no hook to block apply if my OPA policy fails — policy_hooks only
+        fires on the plan, not the apply gate.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would help?
+      description: Your proposed approach. Rough is fine — alternatives welcome.
+      placeholder: |
+        A `preconditions` hook (or a new gate stage) that runs after preview and
+        can fail the apply gate with a custom message, surfaced in the PR comment
+        gate trace.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: capability
+    attributes:
+      label: Which capability area?
+      description: Maps to reeve's OpenSpec capability structure.
+      options:
+        - core (approvals, discovery, locking, preconditions, pr-flow, rendering)
+        - iac (engine adapters: pulumi / terraform / tofu, policy hooks)
+        - auth (providers, bindings, credential exchange)
+        - blob (storage backends: s3 / gcs / azblob / r2 / filesystem)
+        - notifications (channels: slack / webhook / pagerduty, timeline)
+        - drift (detection, scheduling, classification, routing)
+        - observability (OTEL, annotations)
+        - config (loader, schema, migration, env expansion)
+        - vcs (GitHub integration, PR comments, events)
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - New capability (new behavior or config surface)
+        - Improvement to existing behavior
+        - New engine / provider / channel adapter
+        - Configuration / DX
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered
+      description: Workarounds, other tools, or approaches you ruled out — and why.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and found no duplicate.
+          required: true
+        - label: This fits reeve's model (no control plane, no telemetry, self-hosted, MIT).
+          required: true
