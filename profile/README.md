@@ -16,8 +16,8 @@ Self-hosted infrastructure tooling. No SaaS. No telemetry. No accounts.
 ## Principles
 
 - **You own everything.** No control plane. No vendor backend. No phone-home.
-  Observability is yours too: reeve emits OpenTelemetry to *your* collector —
-  nothing ever reaches us.
+  Observability is yours too: reeve emits OpenTelemetry to *your* collector.
+  Nothing ever reaches us.
 - **MIT, forever.** Not a pivot-later license. Full stop.
 - **Explicit over clever.** When a rule fires, you can ask "why?" and get a trace.
 - **Local-first.** Every CI behavior reproducible on a laptop in seconds.
