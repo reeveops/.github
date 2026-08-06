@@ -23,7 +23,9 @@ relicense. See `LICENSE` in the relevant repo.
   regression test that fails before the fix.
 - **Docs.** If you change behavior, update the docs in the same PR.
 - **No telemetry.** Do not add analytics, phone-home, or usage tracking.
-  Ever. PRs that do will be rejected.
+  Ever. PRs that do will be rejected. (User-facing observability is
+  different: OpenTelemetry export to a *user-configured* collector is a
+  feature, not telemetry.)
 - **No new dependencies without justification.** Each dependency is an
   attack surface. Explain why an existing option won't work.
 

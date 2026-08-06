@@ -34,7 +34,9 @@ with a remediation plan within 7 days of acknowledgement.
 
 - **Zero-trust auth by default.** Federated credentials (OIDC, WIF,
   Azure federated) over long-lived secrets.
-- **No telemetry.** We do not phone home. Ever.
+- **No telemetry.** We do not phone home. Ever. reeve can emit
+  OpenTelemetry traces and metrics — but only to a collector *you*
+  configure. Nothing reaches us.
 - **Fork PR deny-by-default.** Untrusted PRs get dry-run-only credentials.
 - **Release signing.** Binaries and checksums are cosign-signed.
 - **Vulnerability scanning on every PR** (govulncheck, gosec,
