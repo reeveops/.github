@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/reeveops/reeve/master/docs/logo.svg" alt="reeveops" width="120" height="120">
 </p>
 
-# reeveops
+# ReeveOps
 
 Self-hosted infrastructure tooling. No SaaS. No telemetry. No accounts.
 
