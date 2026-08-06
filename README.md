@@ -1,6 +1,6 @@
 # .github
 
-Organization-wide defaults and profile for the [reeveops](https://github.com/reeveops) GitHub organization.
+Organization-wide defaults and profile for the [ReeveOps](https://github.com/reeveops) GitHub organization.
 
 ## What lives here
 

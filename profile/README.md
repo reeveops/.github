@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/reeveops/reeve/master/docs/logo.svg" alt="reeveops" width="120" height="120">
+  <img src="https://raw.githubusercontent.com/reeveops/reeve/master/docs/logo.svg" alt="ReeveOps" width="120" height="120">
 </p>
 
 # ReeveOps

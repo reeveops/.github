@@ -1,4 +1,4 @@
-# Contributing to reeveops
+# Contributing to ReeveOps
 
 Thanks for your interest in contributing. This is the org-wide contributor
 guide — individual repos may override it with their own `CONTRIBUTING.md`
