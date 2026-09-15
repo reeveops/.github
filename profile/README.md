@@ -10,7 +10,7 @@ Self-hosted infrastructure tooling. No SaaS. No telemetry. No accounts.
 
 | Project | Description |
 | ------- | ----------- |
-| [**reeve**](https://github.com/reeveops/reeve) | PR-native, self-hosted GitOps orchestrator for Pulumi, Terraform, and OpenTofu. Drop a binary in CI — plans on PRs, gates applies behind approvals and locks, detects drift. You own every arrow. |
+| [**reeve**](https://github.com/reeveops/reeve) | PR-native, self-hosted GitOps orchestrator for Pulumi, Terraform, and OpenTofu. Drop a binary in CI - plans on PRs, gates applies behind approvals and locks, detects drift. You own every arrow. |
 | [**tap**](https://github.com/reeveops/tap) | Homebrew tap. `brew install reeveops/tap/reeve` |
 
 ## Principles
@@ -24,4 +24,4 @@ Self-hosted infrastructure tooling. No SaaS. No telemetry. No accounts.
 
 ---
 
-**New to reeve?** Read the [getting started guide](https://github.com/reeveops/reeve/blob/master/docs/getting-started.md) — zero to PR comment in 10 minutes.
+**New to reeve?** Read the [getting started guide](https://github.com/reeveops/reeve/blob/master/docs/getting-started.md) - zero to PR comment in 10 minutes.
